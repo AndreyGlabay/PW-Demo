@@ -1,0 +1,33 @@
+{
+  bookingid: 983,
+  booking: {
+    firstname: 'Alice',
+    lastname: 'Aliceson',
+    totalprice: 1000,
+    depositpaid: true,
+    bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+    additionalneeds: 'Nature'
+  }
+}
+Booking is created!
+Booking ID ===>  983
+Booking details are...
+{
+  firstname: 'Alice',
+  lastname: 'Aliceson',
+  totalprice: 1000,
+  depositpaid: true,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'Nature'
+}
+Token ===>  be8a80904e0851b
+Booking details updated successfully...
+{
+  firstname: 'Bob',
+  lastname: 'Bobson',
+  totalprice: 2000,
+  depositpaid: true,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'Nature'
+}
+Booking successfully deleted! 🎉

@@ -1,0 +1,11 @@
+Print booking ID:  2196
+Token:  917c9027c904e9d
+{
+  firstname: 'Bob',
+  lastname: 'Bobson',
+  totalprice: 2000,
+  depositpaid: true,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'Nature'
+}
+Booking details updated successfully! 🎉

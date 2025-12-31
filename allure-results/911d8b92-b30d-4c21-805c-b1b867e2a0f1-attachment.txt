@@ -1,0 +1,11 @@
+Print booking ID:  69
+Token:  c72fa01b7b0f77c
+{
+  firstname: 'Charlie',
+  lastname: 'Charlieson',
+  totalprice: 1000,
+  depositpaid: true,
+  bookingdates: { checkin: '2018-01-01', checkout: '2019-01-01' },
+  additionalneeds: 'Mango'
+}
+Booking details updated successfully! 🎉

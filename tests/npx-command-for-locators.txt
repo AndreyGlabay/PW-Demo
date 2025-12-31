@@ -1,0 +1,4 @@
+npx playwright test tests/dynamicwebelements.spec.ts
+npx playwright test tests/dynamicwebelements.spec.ts --headed
+
+when run tests with xpath/css locators, the syntaxs for npx command must be as shown above ^

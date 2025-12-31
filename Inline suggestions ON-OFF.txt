@@ -1,0 +1,11 @@
+To save AI tokens for free inline suggestion - 
+turn OFF the tool when you don't need it (for trivial code)
+and turn ON it if you need it (for complex  code)
+
+How to do:
+
+  Ctrl + Shift + P
+  Type:  Toggle Inline Suggest
+  Enter
+
+This turn OFF <-> ON inlign suggestion 

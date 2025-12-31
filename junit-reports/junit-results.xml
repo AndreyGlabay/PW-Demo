@@ -1,0 +1,132 @@
+<testsuites id="" name="" tests="6" failures="2" skipped="0" errors="0" time="20.067829999999997">
+<testsuite name="day-38-reporters.spec.ts" timestamp="2025-12-22T09:59:21.194Z" hostname="chromium" tests="3" failures="1" skipped="0" time="10.61" errors="0">
+<testcase name="logotest" classname="day-38-reporters.spec.ts" time="3.239">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\day-38-reporters-logotest-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="title test" classname="day-38-reporters.spec.ts" time="3.321">
+<failure message="day-38-reporters.spec.ts:16:5 title test" type="FAILURE">
+<![CDATA[  [chromium] › day-38-reporters.spec.ts:16:5 › title test ──────────────────────────────────────────
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected substring: "Demo Web ShopXXXXXXXXXXXXXXX"
+    Received string:    "Demo Web Shop"
+
+      15 |
+      16 | test('title test', async ({ page }) => {
+    > 17 |     expect(await page.title()).toContain("Demo Web ShopXXXXXXXXXXXXXXX");
+         |                                ^
+      18 | });
+      19 |
+      20 | test('search test', async ({ page }) => {
+        at C:\AQA\PWDemo\tests\day-38-reporters.spec.ts:17:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\day-38-reporters-title-test-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\day-38-reporters-title-test-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\day-38-reporters-title-test-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\day-38-reporters-title-test-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\day-38-reporters-title-test-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\day-38-reporters-title-test-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\day-38-reporters-title-test-chromium\video.webm]]
+
+[[ATTACHMENT|..\test-results\day-38-reporters-title-test-chromium\error-context.md]]
+
+[[ATTACHMENT|..\test-results\day-38-reporters-title-test-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="search test" classname="day-38-reporters.spec.ts" time="4.05">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\day-38-reporters-search-test-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="day-38-reporters.spec.ts" timestamp="2025-12-22T09:59:21.194Z" hostname="firefox" tests="3" failures="1" skipped="0" time="20.367" errors="0">
+<testcase name="logotest" classname="day-38-reporters.spec.ts" time="6.363">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\day-38-reporters-logotest-firefox\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="title test" classname="day-38-reporters.spec.ts" time="6.875">
+<failure message="day-38-reporters.spec.ts:16:5 title test" type="FAILURE">
+<![CDATA[  [firefox] › day-38-reporters.spec.ts:16:5 › title test ───────────────────────────────────────────
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected substring: "Demo Web ShopXXXXXXXXXXXXXXX"
+    Received string:    "Demo Web Shop"
+
+      15 |
+      16 | test('title test', async ({ page }) => {
+    > 17 |     expect(await page.title()).toContain("Demo Web ShopXXXXXXXXXXXXXXX");
+         |                                ^
+      18 | });
+      19 |
+      20 | test('search test', async ({ page }) => {
+        at C:\AQA\PWDemo\tests\day-38-reporters.spec.ts:17:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\day-38-reporters-title-test-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\day-38-reporters-title-test-firefox\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\day-38-reporters-title-test-firefox\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\day-38-reporters-title-test-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\day-38-reporters-title-test-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\day-38-reporters-title-test-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\day-38-reporters-title-test-firefox\video.webm]]
+
+[[ATTACHMENT|..\test-results\day-38-reporters-title-test-firefox\error-context.md]]
+
+[[ATTACHMENT|..\test-results\day-38-reporters-title-test-firefox\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="search test" classname="day-38-reporters.spec.ts" time="7.129">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\day-38-reporters-search-test-firefox\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
